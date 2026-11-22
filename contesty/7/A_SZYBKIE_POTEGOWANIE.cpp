@@ -1,4 +1,3 @@
-// na pewno trzeba szybkie potegowanie modulo...
 
 #include<iostream>
 #include<cstring>
