@@ -32,8 +32,11 @@ int main() {
             }
             
             number += digit * pow(11,power);
+            print(power);
             power--;
         }
+
+        
 
         cout << number << endl;
     }
