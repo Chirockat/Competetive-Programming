@@ -60,14 +60,36 @@ KOLEJNOŚĆ NIE MOŻE ULEC ZMIANIE?
 
 ---------
 
-5 - 5
-5 - 3 - 2
-5 - 3 - 7 - 9
-5 - 4 - 9
+10
+10
+10 + 14
+18
+
+4
+18
+
+18
+
+-------
+Łatwy przykład:
+up-down
+
+Trudniejszy:
+up-down-up-down
 
 
------jaka rekurencja
-tablica o dlugoisci 2^n
+-----moze nie rekurencja?
+
+Jeśli mamy ciag 1 3 5 7, ciagle rosnacy
+to kazde z 2^4 - 1 testow da nam ten sam wynik = 2 * ostatni element
+
+1. czytamy kolejne liczby dopóki rosną - zalozmy ze wczytalismy k kolejnych liczb
+2. zwiększamy output o 2^k - 1 * ostatnia liczba
+
+-----proba uogolnienia
+
+0 1 3 5 7     6 4     3 5 7 9 0
+
 
 
 
