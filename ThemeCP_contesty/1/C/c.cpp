@@ -38,6 +38,7 @@ int main() {
         }
 
         zeros_counter = 0;
+        if (str[])
         j = n - 1;
 
         // prawa strona stringa
