@@ -58,3 +58,37 @@ int main() {
 
     }
 }
+
+
+/*
+Pomysl
+0110001
+1. przechodzimy po kolei przez string, zamieniamy wszystkie serie 0 w jedno 0
+0111
+2. patrzymy na calosc?
+*/
+
+
+#include <iostream>
+
+using namespace std;
+
+#define print(var) cout << #var <<": " << var << endl;
+
+int main() {
+    int t;
+    cin >> t;
+
+    string str;
+    int n;
+
+     for (int i = 0; i < t; i++) {
+        int j = 0;
+
+        while (j < t) {
+            if (str[j] == '0') {
+                for ()
+            }
+        }
+     }
+}
