@@ -15,7 +15,7 @@ int main() {
     }
 
     string searched_key;
-    vector <pair<string, int>> pairs(2100);
+    vector <pair<string, int>> pairs(0);
 
     for (auto [key, value] : mp) {
         cout << key << ": " << value << '\n';
@@ -25,7 +25,7 @@ int main() {
     }
 
     sort(pairs.begin(), pairs.end(),  [](auto a, auto b) {
-        return a.second > b.second;
+        return a.second < b.second;
     });
 
     cout << "ASD" << '\n';
