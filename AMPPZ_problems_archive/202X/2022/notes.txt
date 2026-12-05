@@ -1,0 +1,10 @@
+A   6/10    
+B   5/10    dzialanie na wektorze?      bar
+C   4/10    string operation?           ania
+D   5/10    w miare prosty jak na graf? schroniska
+E   4/10    niska pamiec                nwd
+F   6/10    skomplikowane warunki       roze/fiolki
+
+G   4/10    troche fizyki, wymagane floaty. Trudnosc jest taka ze jeden policjant moze wyprzedzic drugiego, wiec trzeba liczyc wszystkich?
+H   6/10    Dijkstra/A*, ale trudniejsze?
+I   5/10    sens zadania w miare prosty, ale obliczeniowo to moze byc trudne nawet dla duzego limitu
