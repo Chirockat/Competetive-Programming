@@ -76,6 +76,7 @@ int f7 (int number) {
     str = str + "7";
     number = stol(str);
     return number;
+    //albo mozna pomnozyc razy 10 i dodac 7
 }
 
 // [bksp]
@@ -89,7 +90,7 @@ int fbksp (int number) {
         number = stol(str);
         return number;
     }
-    
+    // albo mozna podzielic na 10 po prostu
 }
 
 // [5]
