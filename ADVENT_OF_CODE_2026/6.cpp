@@ -15,6 +15,7 @@ int main()
 {
     ifstream myFile("6_input.txt");
 
+    // lista sasiedztwa
     vector<vector<int>> n_list(SIZE);
 
     string str;
@@ -53,13 +54,14 @@ int main()
 
     cout << endl;
 
+    // liczyby dlugosc boku kwadratu
     for (int i = 1; i < SIZE; i++) {
         if (n_list[i].size() == 0) {
             print(i);
             break;
         }
     }
-    // to nam daje 1681, pierwiastek z tego to 41. Rozmiar boku kwadratu.
+    // to nam daje 1681, pierwiastek z tego to 41. Srodek przekatnej bedzie na 20
 
     int current;
     int prev_a = 0;
